@@ -1,4 +1,4 @@
-# Medical Inventory Platform (Full Stack)
+# Gamotify (Full Stack)
 
 A full‑stack pharmaceutical inventory management system built for healthcare operations. It combines a modern React frontend with a robust Laravel API for real‑time inventory control, role‑based access, and operational reporting.
 
